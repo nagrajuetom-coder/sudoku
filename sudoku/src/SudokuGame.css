@@ -1,0 +1,153 @@
+.sudoku-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.difficulty-buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.difficulty-btn.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.timer {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+.sudoku-board {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  width: 450px;
+  height: 450px;
+  margin: 20px auto;
+  border: 3px solid #333;
+  background: #fff;
+}
+
+.sudoku-cell {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s;
+}
+
+.sudoku-cell.original {
+  color: #000;
+  font-weight: 900;
+  background-color: #f0f0f0;
+}
+
+.sudoku-cell.selected {
+  background-color: #a5d6a7;
+  border: 2px solid #4CAF50;
+}
+
+.sudoku-cell.box-highlight {
+  background-color: #e8f5e9;
+}
+
+.bottom-border { border-bottom: 2px solid #333 !important; }
+.right-border { border-right: 2px solid #333 !important; }
+
+.number-pad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+  max-width: 450px;
+  margin: 20px auto;
+}
+
+.number-btn, .erase-btn {
+  padding: 15px;
+  font-size: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+.number-btn:hover, .erase-btn:hover {
+  background: #f0f0f0;
+}
+
+.action-buttons {
+  margin-top: 20px;
+}
+
+.reset-btn, .next-btn {
+  padding: 12px 30px;
+  margin: 0 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reset-btn {
+  background-color: #ff9800;
+  color: white;
+}
+
+.next-btn {
+  background-color: #2196F3;
+  color: white;
+}
+
+.message {
+  margin: 15px 0;
+  padding: 10px;
+  background-color: #d4edda;
+  color: #155724;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.win-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.win-content {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+}
